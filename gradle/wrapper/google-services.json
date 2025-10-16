@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "740443947129",
+    "project_id": "chat--kotlin-c0526",
+    "storage_bucket": "chat--kotlin-c0526.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:740443947129:android:a919304443b4897a3054a8",
+        "android_client_info": {
+          "package_name": "com.daihanainsfran.chat_kotlin"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCW-B2KnFaG6hiVCMZjSuBSo1JsihTsTtQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
